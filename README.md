@@ -72,15 +72,134 @@ ReviewsData provides a unified API to access real-time customer reviews and sent
 
 Everything profiled for ReviewsData is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/reviewsdataapi-com/](https://apis.io/providers/reviewsdataapi-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (10)
+
+- [ReviewsData Apple App Store API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-apple-app-store-api/) — The Apple App Store API from ReviewsData, for apple app store.
+- [ReviewsData B2B Software & Agencies API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-b2b-software-agencies-api/) — The B2B Software & Agencies API from ReviewsData, for b2b software & agencies.
+- [ReviewsData G2 SaaS Software Reviews API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-g2-saas-software-reviews-api/) — B2B SaaS product search, canonical slug resolution, verified Pros/Cons reviews, NPS scores & sentiment polarity.
+- [ReviewsData Glassdoor Employer Reputation API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-glassdoor-employer-reputation-api/) — Employer company search, CEO approval, workplace sub-ratings & employee Pros/Cons reviews with sentiment polarity.
+- [ReviewsData Google Maps Reviews API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-google-maps-reviews-api/) — Google Business Profile (GBP) place discovery, review extraction, reviewer footprint & fake-review burst monitoring.
+- [ReviewsData Mobile App Stores API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-mobile-app-stores-api/) — Real-time Google Play Store & Apple App Store customer reviews, app versions & developer replies.
+- [ReviewsData TripAdvisor Hospitality API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-tripadvisor-hospitality-api/) — Destination geo_id discovery & ranked restaurant/hospitality reputation intelligence.
+- [ReviewsData Trustpilot API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-trustpilot-api/) — The Trustpilot API from ReviewsData, for trustpilot.
+- [ReviewsData Trustpilot Reputation API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-trustpilot-reputation-api/) — Domain reviews, TrustScore, star distributions, AI summaries & verified reviewer badges.
+- [ReviewsData Yelp Local Business API](https://apis.io/apis/reviewsdataapi-com/reviewsdataapi-com-yelp-local-business-api/) — Local business search & full-length Yelp customer reviews without the 3-review Fusion cap.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ReviewsData Agentic Access](https://apis.io/agentic-access/reviewsdataapi-com/reviewsdataapi-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [V1AppStoreReviewsResponse](https://apis.io/schemas/reviewsdataapi-com/reviewsdataapi-com-v1-app-store-reviews-response/)
+- [V1GooglePlayReviewsResponse](https://apis.io/schemas/reviewsdataapi-com/reviewsdataapi-com-v1-google-play-reviews-response/)
+- [V1TrustpilotCompanyResponse](https://apis.io/schemas/reviewsdataapi-com/reviewsdataapi-com-v1-trustpilot-company-response/)
+- [V1TrustpilotReviewsResponse](https://apis.io/schemas/reviewsdataapi-com/reviewsdataapi-com-v1-trustpilot-reviews-response/)
+- [V1YelpReviewsResponse](https://apis.io/schemas/reviewsdataapi-com/reviewsdataapi-com-v1-yelp-reviews-response/)
+- [V1YelpSearchResponse](https://apis.io/schemas/reviewsdataapi-com/reviewsdataapi-com-v1-yelp-search-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Reviewsdataapi Com Context](https://apis.io/jsonld/reviewsdataapi-com/reviewsdataapi-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ReviewsData API Rules](https://apis.io/rules/reviewsdataapi-com/reviewsdataapi-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ReviewsData Authentication](https://apis.io/security/reviewsdataapi-com/reviewsdataapi-com-authentication/)
+- [ReviewsData Domain Security](https://apis.io/security/reviewsdataapi-com/reviewsdataapi-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [ReviewsData Plans Pricing](https://apis.io/plans/reviewsdataapi-com/reviewsdataapi-com-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://reviewsdataapi.com/)
+- [Documentation](https://reviewsdataapi.com/docs)
+- [Getting started](https://reviewsdataapi.com/guides/app-store-and-google-play-reviews-mcp-api)
+- [API reference](https://reviewsdataapi.com/docs)
+- [Pricing](https://reviewsdataapi.com/pricing)
+- [Terms of service](https://reviewsdataapi.com/terms)
+- [Privacy policy](https://reviewsdataapi.com/privacy)
+- [Status](https://reviewsdataapi.com/status)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/reviewsdataapi-com/](https://apis.io/providers/reviewsdataapi-com/).
+**Kin Score 60.2** — strong · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 91.1 |
+| Contract quality | 69.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 56.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/reviewsdataapi-com/](https://apis.io/providers/reviewsdataapi-com/).
 
 ## How this profile is made
 
